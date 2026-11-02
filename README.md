@@ -26,6 +26,10 @@
 
 -----
 
+<img src="https://joaopauloaramuni.github.io/image/ti2-cc-front-end.png" alt="banner"/>
+
+-----
+
 ### Sumário:
 - [Plano de Ensino](https://github.com/joaopauloaramuni/trabalho-interdisciplinar-aplicacoes-para-cenarios-reais/tree/main/PLANO%20DE%20ENSINO)
 
