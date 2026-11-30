@@ -37,7 +37,7 @@
 #### Links úteis:
 
 ##### Calendário Acadêmico
-- 📅 [Calendário Acadêmico 2026 - PUC Minas](https://github.com/user-attachments/files/24117743/calendario-academico-2026.pdf)
+- 📅 [Calendário Acadêmico 2027 - PUC Minas](https://github.com/user-attachments/files/35641019/calendario-academico-2027.pdf)
 
 ##### 📚 Referências gerais
 
