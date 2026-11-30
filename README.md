@@ -159,7 +159,7 @@ Esses recursos ajudam a **elevar seu aprendizado, organizar seus projetos e turb
 -----
 
 <div align="center">
-  <img width="70%" alt="pucminas" src="https://joaopauloaramuni.github.io/image/engsoft2.svg?raw=true"/>
+  <img width="70%" alt="pucminas" src="https://joaopauloaramuni.github.io/image/cc.svg?raw=true"/>
 </div>
 
 -----
